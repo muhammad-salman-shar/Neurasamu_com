@@ -21,7 +21,9 @@ const SITE_CONFIG = {
       "samulab": "https://github.com/neurasamu-ai/Samu-Lab/releases/download/SaMu_Lab/SaMu.Lab.apk",
       "samuchat": "https://github.com/neurasamu-ai/Samu-Chat/releases/download/SaMu_Chat/SaMu.Chat.apk",
       "nsmvb": "https://github.com/muhammad-salman-shar/nsm-ai/actions/runs/41320511138/artifacts/13089001745",
-      "sltasker": "https://github.com/neurasamu-ai/Sl-tasker/releases/download/%23sl-tasker1.2/sl.tasker.apk"
+      "sltasker": "https://github.com/neurasamu-ai/Sl-tasker/releases/download/%23sl-tasker1.2/sl.tasker.apk",
+      "samulab_win": "https://github.com/muhammad-salman-shar/server-linux/actions/runs/45043389163/artifacts/14762104878",
+      "samulab_linux": "https://github.com/muhammad-salman-shar/server-linux/actions/runs/45043389163/artifacts/14762981431"
     }
   },
   "SOCIALS": [
@@ -62,6 +64,23 @@ const SITE_CONFIG = {
         "reviews": "520",
         "downloads": "3.2k+",
         "shares": "240"
+      }
+    },
+    {
+      "id": "samulab_desktop",
+      "name": "SaMu Lab (Desktop)",
+      "tagline": "Universal Local AI Studio",
+      "category": "AI Server · Desktop",
+      "platform": "Windows / Linux",
+      "status": "released",
+      "iconSvg": "<rect x=\"2\" y=\"4\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M8 20h8M12 16v4M9 9l3 3 3-3\"/>",
+      "short": "A universal, all-in-one local AI studio for 64-bit Linux and Windows. Chat, generate media, and run an OpenAI-compatible server locally.",
+      "about": "<p>SaMu Lab by NeuraSaMu is a universal, all-in-one local AI studio for 64-bit Linux and Windows. Designed for complete privacy, zero monthly subscriptions, and total hardware freedom, SaMu Lab unites a sleek desktop AI chat workspace with a high-performance, OpenAI-compatible local API server inside a single application. Available as a native Linux DEB package, Windows MSI installer, and Windows Portable ZIP.</p><p><strong>Dual Live Architecture</strong><br>Switch seamlessly between Chat and Server from the centered top bar without pausing or restarting anything. Both interfaces stay alive in parallel. Chat directly on your PC while simultaneously serving live API requests to your phone, browser extensions, or coding tools. The integrated Real-Time Monitor tracks active requests, live generation speed in tokens per second, total tokens processed, and a live color-coded activity log.</p><p><strong>Multimodal Power</strong><br>Go beyond text. Run GGUF language models with vision analysis by attaching mmproj projectors and LoRA adapters inside each model's dedicated settings panel. Switch modes from one clean dropdown to generate images with reference image-to-image support via stable-diffusion.cpp, synthesize natural speech using neural Piper ONNX voices or built-in OS TTS, or create video clips with local diffusion models.</p><p><strong>Smart Thinking Engine</strong><br>Take real control over reasoning models. Choose from six precision modes in the top-left dropdown: Auto, Off, Low, High (+25% deeper), Max (+50% deeper), and Ultra (+80% maximum reasoning depth). Watch live reasoning stream inside a compact collapsible box that automatically hides as soon as the final answer begins.</p><p><strong>Universal File Analyzer</strong><br>Attach PDF documents, Word files (DOCX), Excel spreadsheets (XLSX), PowerPoint presentations (PPTX), Markdown, JSON, CSV, source code, images, and audio directly into your conversations. SaMu Lab extracts and structures content completely offline without sending a single byte to external servers.</p><p><strong>Hardware Profiling & Auto-Tune</strong><br>SaMu Lab inspects every GGUF model's header in milliseconds to detect and auto-fill its true native maximum context window. Built-in Hardware Profiling automatically detects CPU cores, system RAM, and NVIDIA CUDA or Vulkan GPUs to recommend ideal thread counts and GPU offload layers with one-click Auto-Tune.</p><p><strong>Private AI Hub</strong><br>Turn your computer into a private AI hub for every device you own. SaMu Lab serves OpenAI-compatible chat, image, audio, and video endpoints protected by customizable API keys and optional authentication. Toggle between This Device (localhost) and Other Device URLs, backed by built-in guides for Wi-Fi, Hotspot, ADB bridging, and secure remote tunnels.</p><p><strong>SaMu Chat Client</strong><br>Crafted for smooth daily use, SaMu Chat delivers token-by-token streaming, live Markdown with copyable code blocks, color emojis, multi-API profiles, custom instructions, collapsible sidebar history, Read Aloud, Dark/Light/System themes, and desktop shortcuts. Own your AI with SaMu Lab.</p>",
+      "stats": {
+        "rating": 4.9,
+        "reviews": "320",
+        "downloads": "2.4k+",
+        "shares": "110"
       }
     },
     {
@@ -168,6 +187,26 @@ const SITE_CONFIG = {
     }
   ],
   "POSTS_DATA": [
+    {
+      "id": "samulab-desktop-launch",
+      "date": "2026-11-23",
+      "dateLabel": "November 23, 2026",
+      "category": "Release",
+      "title": "SaMu Lab Desktop — Universal Local AI Studio",
+      "subtitle": "Zero subscriptions. Total privacy. Windows and Linux.",
+      "excerpt": "SaMu Lab Desktop brings the power of local AI to your PC. Dual-live architecture, multimodal generation (image, audio, video), and a Smart Thinking Engine.",
+      "body": "<p>Today we are expanding the lab to your desktop. <strong>SaMu Lab Desktop</strong> is a universal, all-in-one local AI studio for 64-bit Windows and Linux.</p><p>Designed for complete privacy and zero subscriptions, it combines a sleek desktop AI chat workspace with an OpenAI-compatible local API server.</p><ul><li><strong>Dual Live Architecture:</strong> Use Chat and Server simultaneously.</li><li><strong>Multimodal Power:</strong> Generate images, audio, and video natively.</li><li><strong>Smart Thinking Engine:</strong> Take full control of reasoning depths (Low to Ultra).</li><li><strong>Universal File Analyzer:</strong> Drop PDFs, DOCX, XLSX, and source code.</li><li><strong>Hardware Profiling:</strong> Auto-detects CUDA/Vulkan GPUs and tunes offload layers.</li></ul><p>Download the MSI installer or Linux DEB package from the Store.</p>",
+      "tags": [
+        "Release",
+        "Desktop",
+        "Local AI",
+        "SaMu Lab"
+      ],
+      "seed": {
+        "likes": 156,
+        "shares": 42
+      }
+    },
     {
       "id": "sl-tasker-live",
       "date": "2026-11-20",

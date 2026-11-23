@@ -596,18 +596,32 @@
         }
       }
 
-      var dlBtn = document.getElementById('modalDownload');
-      var dlLink = (SITE_CONFIG.LINKS && SITE_CONFIG.LINKS.apps && SITE_CONFIG.LINKS.apps[app.id]) || '';
-      if (dlBtn){
+      var actionsContainer = document.getElementById('modalActions');
+      actionsContainer.innerHTML = ''; // Clear existing buttons
+
+      if (app.id === 'samulab_desktop') {
+        var winLink = (SITE_CONFIG.LINKS && SITE_CONFIG.LINKS.apps && SITE_CONFIG.LINKS.apps.samulab_win) || '#';
+        var linuxLink = (SITE_CONFIG.LINKS && SITE_CONFIG.LINKS.apps && SITE_CONFIG.LINKS.apps.samulab_linux) || '#';
+        
+        actionsContainer.innerHTML = 
+          '<a class="btn btn--primary app-download-btn" href="' + winLink + '" target="_blank" rel="noopener" aria-label="Download for Windows" style="margin-right:8px; margin-bottom:8px;">' +
+            'Download for Windows <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>' +
+          '</a>' +
+          '<a class="btn btn--primary app-download-btn" href="' + linuxLink + '" target="_blank" rel="noopener" aria-label="Download for Linux" style="margin-bottom:8px;">' +
+            'Download for Linux <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>' +
+          '</a>';
+      } else {
+        var dlBtn = document.createElement('a');
+        dlBtn.className = 'btn btn--primary app-download-btn';
+        dlBtn.id = 'modalDownload';
+        dlBtn.setAttribute('download', '');
+        
+        var dlLink = (SITE_CONFIG.LINKS && SITE_CONFIG.LINKS.apps && SITE_CONFIG.LINKS.apps[app.id]) || '';
         var hasLink = (app.status === 'released' && dlLink && dlLink !== 'UPLOAD');
+        
         if (hasLink){
           dlBtn.href = dlLink;
-          dlBtn.removeAttribute('aria-disabled');
-          dlBtn.classList.remove('btn--ghost');
-          dlBtn.classList.add('btn--primary');
-          dlBtn.style.opacity = '';
-          dlBtn.style.pointerEvents = '';
-          dlBtn.innerHTML = 'Download APK <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>';
+          dlBtn.innerHTML = 'Download ' + (app.platform.indexOf('Windows') !== -1 || app.platform.indexOf('Linux') !== -1 ? '' : 'APK') + ' <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>';
         } else {
           dlBtn.href = '#';
           dlBtn.setAttribute('aria-disabled', 'true');
@@ -617,6 +631,7 @@
           dlBtn.style.pointerEvents = 'none';
           dlBtn.innerHTML = (app.status === 'soon' ? 'Release Soon' : 'In Development') + ' <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>';
         }
+        actionsContainer.appendChild(dlBtn);
       }
 
       var s = app.stats || {};
