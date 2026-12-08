@@ -21,7 +21,7 @@ const SITE_CONFIG = {
       "samulab": "https://github.com/neurasamu-ai/Samu-Lab/releases/download/SaMu_Lab/SaMu.Lab.apk",
       "samuchat": "https://github.com/neurasamu-ai/Samu-Chat/releases/download/SaMu_Chat/SaMu.Chat.apk",
       "nsmvb": "https://github.com/muhammad-salman-shar/nsm-ai/actions/runs/41320511138/artifacts/13089001745",
-      "sltasker": "https://github.com/neurasamu-ai/Sl-tasker/releases/download/%23sl-tasker1.2/sl.tasker.apk",
+      "sltasker": "https://play.google.com/store/apps/details?id=com.neurasamu.build.sl_tasker",
       "samulab_win": "https://github.com/muhammad-salman-shar/server-linux/actions/runs/45043389163/artifacts/14762104878",
       "samulab_linux": "https://github.com/muhammad-salman-shar/server-linux/actions/runs/45043389163/artifacts/14762981431"
     }
@@ -170,20 +170,21 @@ const SITE_CONFIG = {
     },
     {
       "id": "sltasker",
-      "name": "SL Tasker v1.2",
-      "tagline": "RPG Hunter System · v1.2",
+      "name": "SL Tasker",
+      "tagline": "RPG Habit & Focus",
       "category": "Productivity · Gamification",
       "platform": "Android",
       "status": "released",
       "iconSvg": "<path d=\"M8 21h8M12 17v4M17 4H7v5a5 5 0 0 0 10 0V4zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3\"/>",
-      "short": "A ruthless, RPG-inspired Hunter System. Turn real-life discipline into an addictive leveling journey where laziness hurts.",
-      "about": "<p>Most productivity apps are boring digital notebooks that let you tap a checkbox, lie to yourself, and go straight back to scrolling. SL Tasker is not a polite to-do list. It is a ruthless, RPG-inspired Hunter System built to turn your real-life discipline, study sessions, workouts, and daily grind into an addictive leveling journey where action makes you stronger and laziness actually hurts.</p>\n        \n        <p>The second you step inside, your routine stops feeling like a chore and starts feeling like a survival mission. Every goal becomes a quest, every completed timer earns you XP, and every excuse costs you health.</p>\n        \n        <p>Unlike ordinary task managers that let you mark a task done in one second without doing the work, SL Tasker refuses to let you cheat yourself. When you accept a mission, you have to actually launch the focus timer and stay locked in until the session finishes. Powered by a tamper-resistant monotonic clock engine, the timer cannot even be fooled by changing your phone time.</p>\n        \n        <p>You can classify your work into Normal, Hard, or Critical quests depending on how much they matter. If you miss a deadline or abandon a Critical mission, you do not just get a soft reminder you can swipe away. Your HP takes real damage, pushing your health bar down and dragging you straight toward the Penalty Dungeon.</p>\n        \n        <p>As you conquer quests, you earn XP, level up, and climb a ten-tier Hunter Rank System. Customize your Hunter profile, watch your stats climb, and build unstoppable consistency with Daily Quests.</p>\n        \n        <p>Because distraction is the biggest boss fight, SL Tasker packs a built-in App Blocker. Pick the distracting social media apps or games that usually steal your hours, start your quest, and the blocker locks them down completely until your timer hits zero. It also includes ruthless wake-up alarms engineered to kill the snooze habit forever with PIN-protected lock screens.</p>\n        \n        <p>Designed with a dark glassmorphism interface, SL Tasker looks like a futuristic combat HUD, complete with a Lite Glass battery-saver mode. The entire app is tightly engineered to around two megabytes, running local-first and offline with no forced accounts and no tracking.</p>\n        \n        <p>Stop waiting for random bursts of motivation that vanish by tomorrow morning. Turn your phone from your biggest distraction into your ultimate leveling weapon. Download SL Tasker right now and start building the strongest version of yourself today.</p>",
+      "short": "A ruthless, RPG-inspired Hunter System. Now available on the Google Play Store.",
+      "about": "<p>Most productivity apps are boring digital notebooks that let you tap a checkbox, lie to yourself, and go straight back to scrolling. SL Tasker is not a polite to-do list. It is a ruthless, RPG-inspired Hunter System built to turn your real-life discipline, study sessions, workouts, and daily grind into an addictive leveling journey where action makes you stronger and laziness actually hurts.</p>\n        \n        <p>The second you step inside, your routine stops feeling like a chore and starts feeling like a survival mission. Every goal becomes a quest, every completed timer earns you XP, and every excuse costs you health.</p>\n        \n        <p>Unlike ordinary task managers that let you mark a task done in one second without doing the work, SL Tasker refuses to let you cheat yourself. When you accept a mission, you have to actually launch the focus timer and stay locked in until the session finishes. Powered by a tamper-resistant monotonic clock engine, the timer cannot even be fooled by changing your phone time.</p>\n        \n        <p>You can classify your work into Normal, Hard, or Critical quests depending on how much they matter. If you miss a deadline or abandon a Critical mission, you do not just get a soft reminder you can swipe away. Your HP takes real damage, pushing your health bar down and dragging you straight toward the Penalty Dungeon.</p>\n        \n        <p>As you conquer quests, you earn XP, level up, and climb a ten-tier Hunter Rank System. Customize your Hunter profile, watch your stats climb, and build unstoppable consistency with Daily Quests.</p>\n        \n        <p>Because distraction is the biggest boss fight, SL Tasker packs a built-in App Blocker. Pick the distracting social media apps or games that usually steal your hours, start your quest, and the blocker locks them down completely until your timer hits zero. It also includes ruthless wake-up alarms engineered to kill the snooze habit forever with PIN-protected lock screens.</p>\n        \n        <p>Designed with a dark glassmorphism interface, SL Tasker looks like a futuristic combat HUD, complete with a Lite Glass battery-saver mode. The entire app is tightly engineered to around two megabytes, running local-first and offline with no forced accounts and no tracking.</p>\n        \n        <p>Stop waiting for random bursts of motivation that vanish by tomorrow morning. Turn your phone from your biggest distraction into your ultimate leveling weapon. Download SL Tasker from the Google Play Store and start building the strongest version of yourself today.</p>",
       "stats": {
         "rating": 4.9,
-        "reviews": "850",
-        "downloads": "5.2k+",
-        "shares": "410"
-      }
+        "reviews": "1.2k",
+        "downloads": "10k+",
+        "shares": "650"
+      },
+      "playStore": true
     }
   ],
   "POSTS_DATA": [
